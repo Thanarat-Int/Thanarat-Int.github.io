@@ -1,0 +1,303 @@
+/* ===== Portfolio Intro ===== */
+.verse-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    color: #f3f8ff;
+    background: #040713;
+}
+
+.verse-gate::backdrop {
+    background: #040713;
+}
+
+.vg-layout {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    min-height: 100%;
+    padding: 2rem 1rem;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 78%, #172960 0%, transparent 53%),
+        radial-gradient(ellipse at 20% 52%, #160f31, transparent 50%),
+        radial-gradient(ellipse at 77% 48%, #07283b, transparent 46%);
+}
+
+.vg-layout::before,
+.vg-layout::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.vg-layout::before {
+    inset: 0;
+    background:
+        radial-gradient(circle, #afdaff 0.65px, transparent 1.6px) 14px 19px / 161px 143px,
+        radial-gradient(circle, #9f8cff 0.5px, transparent 1.25px) 67px 54px / 127px 91px,
+        radial-gradient(circle, #639edc 0.4px, transparent 1px) 40px 101px / 79px 113px;
+    opacity: 0.48;
+    mask-image: radial-gradient(ellipse at center, transparent 11%, #000 64%, transparent 100%);
+}
+
+.vg-layout::after {
+    inset: auto -55% -42% -55%;
+    height: 77%;
+    transform: perspective(440px) rotateX(63deg);
+    transform-origin: center top;
+    background-image:
+        linear-gradient(#649bfc36 1px, transparent 1px),
+        linear-gradient(90deg, #649bfc36 1px, transparent 1px);
+    background-size: 4.5rem 3.5rem;
+    mask-image: radial-gradient(ellipse at 50% 0%, #000 4%, transparent 61%);
+}
+
+.vg-portal {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: max(16rem, min(88vw, 81svh, 48rem));
+    aspect-ratio: 1;
+    pointer-events: none;
+}
+
+.vg-field {
+    position: absolute;
+    inset: 2%;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, #080d20 41%, #0c1732 65%, #102d62 79%, transparent 100%);
+    box-shadow: 0 0 4.75rem #3c6bfa39;
+}
+
+.vg-field::before {
+    content: '';
+    position: absolute;
+    inset: -1%;
+    border-radius: 50%;
+    background: conic-gradient(from 14deg, #e7fbff, #3aa8ff 18%, #6562ff 36%, #a296ff 52%,
+        #51bbff 72%, #153183 86%, #e7fbff);
+    mask-image: radial-gradient(farthest-side, transparent 97.4%, #000 99%, transparent 100%);
+    opacity: 0.68;
+}
+
+.vg-energy {
+    position: absolute;
+    inset: -14%;
+    width: 128%;
+    height: 128%;
+}
+
+.vg-enter {
+    --vg-entry-size: clamp(8rem, min(40vw, 29svh), 15rem);
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    width: calc(var(--vg-entry-size) + 2.5rem);
+    height: var(--vg-entry-size);
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.vg-core {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr);
+    place-items: center;
+    width: var(--vg-entry-size);
+    height: var(--vg-entry-size);
+    pointer-events: none;
+}
+
+.vg-aura {
+    position: absolute;
+    z-index: -1;
+    top: -63%;
+    left: -50%;
+    width: 200%;
+    height: 190%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.vg-aura[data-rendered] {
+    opacity: 1;
+}
+
+.vg-core::before {
+    content: '';
+    position: absolute;
+    z-index: -2;
+    inset: -20% -28% -29%;
+    background:
+        radial-gradient(ellipse 26% 36% at 50% 46%, #4080fa5c, transparent 92%),
+        radial-gradient(ellipse 36% 38% at 50% 61%, #3a42b786, #19274e42 60%, transparent 92%);
+    filter: blur(6px);
+    pointer-events: none;
+}
+
+.vg-core:has(.vg-aura[data-rendered])::before {
+    opacity: 0.42;
+}
+
+.vg-core::after {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset: 6% 9%;
+    background: linear-gradient(158deg, transparent 44%, #75bdff55 47%, #dcf5ffe6 49%,
+        #f4fcff 50%, #8ed9ff9a 52%, transparent 57%) 50% 122% / 120% 235% no-repeat;
+    mask: url('../img/thanarat-logo.png?v=2') center / contain no-repeat;
+    mix-blend-mode: screen;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.vg-enter-logo {
+    --logo-brightness: 1.18;
+    display: block;
+    width: 82%;
+    height: 88%;
+    object-fit: contain;
+    filter:
+        brightness(var(--logo-brightness))
+        drop-shadow(0 0 1px #effbff)
+        drop-shadow(0 0 2.6px #c2e9fff0)
+        drop-shadow(0 0 7px #477eff8c);
+    pointer-events: none;
+    user-select: none;
+}
+
+.vg-enter:is(:hover, :active, :focus-visible) .vg-enter-logo,
+.is-opening .vg-enter-logo {
+    --logo-brightness: 1.34;
+}
+
+.vg-enter:is(:hover, :active) .vg-core::before,
+.is-opening .vg-core::before {
+    filter: blur(4px) brightness(1.32);
+}
+
+.vg-enter:focus-visible {
+    outline: 2px solid transparent;
+    outline-offset: 0.25rem;
+}
+
+@media (forced-colors: active) {
+    .vg-enter:focus-visible {
+        outline-color: Highlight;
+    }
+}
+
+.vg-crossing {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, #eefaff, #9acbff 24%, #4a6cf4 52%, #172854 77%, #040713);
+    opacity: 0;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .verse-gate {
+        --vg-open-duration: 1.2s;
+    }
+
+    .vg-enter:active .vg-core::after,
+    .is-opening .vg-core::after {
+        animation: vg-core-scan-on-open calc(var(--vg-open-duration) * 0.4) ease-out both;
+    }
+
+    .vg-core:not(:has(.vg-aura[data-rendered]))::before {
+        animation: vg-core-charge 3.2s ease-in-out infinite;
+    }
+
+    .is-opening .vg-portal {
+        animation: vg-open-portal var(--vg-open-duration) cubic-bezier(0.62, 0.05, 0.55, 1) both;
+    }
+
+    .is-opening .vg-portal::after {
+        content: '';
+        position: absolute;
+        inset: 9%;
+        border-radius: 50%;
+        background: radial-gradient(ellipse, #edf8ff 4%, #96c8ff 22%, #6371ff87 48%, transparent 70%);
+        animation: vg-ignite calc(var(--vg-open-duration) * 0.86) cubic-bezier(0.4, 0, 0.46, 1) both;
+    }
+
+    .is-opening .vg-enter {
+        animation: vg-clear-entry calc(var(--vg-open-duration) * 0.46) ease-in both;
+        pointer-events: none;
+    }
+
+    .is-opening .vg-crossing {
+        animation: vg-cross-portal var(--vg-open-duration) ease-in both;
+    }
+
+    body.entering-site main,
+    body.entering-site #header {
+        animation: site-reveal 0.4s ease-out both;
+    }
+
+    @keyframes vg-core-scan-on-open {
+        from {
+            background-position: 50% 108%;
+            opacity: 0.18;
+        }
+
+        45% { opacity: 1; }
+
+        to {
+            background-position: 50% -12%;
+            opacity: 0;
+        }
+    }
+
+    @keyframes vg-core-charge {
+        0%, 100% { opacity: 0.74; }
+        38% { opacity: 1; }
+    }
+
+    @keyframes vg-open-portal {
+        0% { transform: scale(1); }
+        22% { transform: scale(0.95); filter: brightness(1.65); }
+        65% { filter: brightness(1.8); }
+        100% { transform: scale(5); filter: brightness(1.05); }
+    }
+
+    @keyframes vg-ignite {
+        0% { opacity: 0; transform: scale(0.02, 0.48); }
+        27% { opacity: 0.9; transform: scale(0.035, 0.85); }
+        75% { opacity: 0.7; }
+        100% { opacity: 0; transform: scale(1); }
+    }
+
+    @keyframes vg-clear-entry {
+        to { opacity: 0; }
+    }
+
+    @keyframes vg-cross-portal {
+        0%, 40% { opacity: 0; }
+        74% { opacity: 0.62; }
+        100% { opacity: 0.24; }
+    }
+
+    @keyframes site-reveal {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+}

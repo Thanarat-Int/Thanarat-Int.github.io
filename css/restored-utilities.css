@@ -1,0 +1,737 @@
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style: ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style: ;
+}
+
+.restored-portfolio .absolute {
+  position: absolute
+}
+
+.restored-portfolio .relative {
+  position: relative
+}
+
+.restored-portfolio .inset-0 {
+  inset: 0px
+}
+
+.restored-portfolio .left-0 {
+  left: 0px
+}
+
+.restored-portfolio .left-4 {
+  left: 1rem
+}
+
+.restored-portfolio .top-0 {
+  top: 0px
+}
+
+.restored-portfolio .top-4 {
+  top: 1rem
+}
+
+.restored-portfolio .z-0 {
+  z-index: 0
+}
+
+.restored-portfolio .z-10 {
+  z-index: 10
+}
+
+.restored-portfolio .mx-auto {
+  margin-left: auto;
+  margin-right: auto
+}
+
+.restored-portfolio .mb-1 {
+  margin-bottom: 0.25rem
+}
+
+.restored-portfolio .mb-10 {
+  margin-bottom: 2.5rem
+}
+
+.restored-portfolio .mb-12 {
+  margin-bottom: 3rem
+}
+
+.restored-portfolio .mb-16 {
+  margin-bottom: 4rem
+}
+
+.restored-portfolio .mb-4 {
+  margin-bottom: 1rem
+}
+
+.restored-portfolio .mb-5 {
+  margin-bottom: 1.25rem
+}
+
+.restored-portfolio .mb-6 {
+  margin-bottom: 1.5rem
+}
+
+.restored-portfolio .mb-8 {
+  margin-bottom: 2rem
+}
+
+.restored-portfolio .mr-2 {
+  margin-right: 0.5rem
+}
+
+.restored-portfolio .mt-1 {
+  margin-top: 0.25rem
+}
+
+.restored-portfolio .mt-10 {
+  margin-top: 2.5rem
+}
+
+.restored-portfolio .mt-2 {
+  margin-top: 0.5rem
+}
+
+.restored-portfolio .mt-4 {
+  margin-top: 1rem
+}
+
+.restored-portfolio .mt-6 {
+  margin-top: 1.5rem
+}
+
+.restored-portfolio .flex {
+  display: flex
+}
+
+.restored-portfolio .inline-flex {
+  display: inline-flex
+}
+
+.restored-portfolio .grid {
+  display: grid
+}
+
+.restored-portfolio .hidden {
+  display: none
+}
+
+.restored-portfolio .h-64 {
+  height: 16rem
+}
+
+.restored-portfolio .h-full {
+  height: 100%
+}
+
+.restored-portfolio .w-full {
+  width: 100%
+}
+
+.restored-portfolio .max-w-4xl {
+  max-width: 56rem
+}
+
+.restored-portfolio .max-w-5xl {
+  max-width: 64rem
+}
+
+.restored-portfolio .max-w-6xl {
+  max-width: 72rem
+}
+
+.restored-portfolio .transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.restored-portfolio .grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+
+.restored-portfolio .flex-col {
+  flex-direction: column
+}
+
+.restored-portfolio .flex-wrap {
+  flex-wrap: wrap
+}
+
+.restored-portfolio .items-center {
+  align-items: center
+}
+
+.restored-portfolio .justify-center {
+  justify-content: center
+}
+
+.restored-portfolio .justify-between {
+  justify-content: space-between
+}
+
+.restored-portfolio .gap-0 {
+  gap: 0px
+}
+
+.restored-portfolio .gap-3 {
+  gap: 0.75rem
+}
+
+.restored-portfolio .gap-4 {
+  gap: 1rem
+}
+
+.restored-portfolio .gap-6 {
+  gap: 1.5rem
+}
+
+.restored-portfolio .gap-8 {
+  gap: 2rem
+}
+
+.restored-portfolio .overflow-hidden {
+  overflow: hidden
+}
+
+.restored-portfolio .rounded-2xl {
+  border-radius: 1rem
+}
+
+.restored-portfolio .rounded-3xl {
+  border-radius: 1.5rem
+}
+
+.restored-portfolio .rounded-full {
+  border-radius: 9999px
+}
+
+.restored-portfolio .rounded-lg {
+  border-radius: 0.5rem
+}
+
+.restored-portfolio .rounded-xl {
+  border-radius: 0.75rem
+}
+
+.restored-portfolio .border {
+  border-width: 1px
+}
+
+.restored-portfolio .border-0 {
+  border-width: 0px
+}
+
+.restored-portfolio .border-cyan-500\/30 {
+  border-color: rgb(6 182 212 / 0.3)
+}
+
+.restored-portfolio .border-cyan-900\/50 {
+  border-color: rgb(22 78 99 / 0.5)
+}
+
+.restored-portfolio .bg-black\/20 {
+  background-color: rgb(0 0 0 / 0.2)
+}
+
+.restored-portfolio .bg-blue-500\/10 {
+  background-color: rgb(59 130 246 / 0.1)
+}
+
+.restored-portfolio .bg-cyan-500\/10 {
+  background-color: rgb(6 182 212 / 0.1)
+}
+
+.restored-portfolio .bg-cyan-500\/20 {
+  background-color: rgb(6 182 212 / 0.2)
+}
+
+.restored-portfolio .bg-gray-800\/80 {
+  background-color: rgb(31 41 55 / 0.8)
+}
+
+.restored-portfolio .bg-green-500\/10 {
+  background-color: rgb(34 197 94 / 0.1)
+}
+
+.restored-portfolio .bg-orange-500\/10 {
+  background-color: rgb(249 115 22 / 0.1)
+}
+
+.restored-portfolio .bg-pink-500\/10 {
+  background-color: rgb(236 72 153 / 0.1)
+}
+
+.restored-portfolio .bg-purple-500\/10 {
+  background-color: rgb(168 85 247 / 0.1)
+}
+
+.restored-portfolio .bg-yellow-500\/10 {
+  background-color: rgb(234 179 8 / 0.1)
+}
+
+.restored-portfolio .bg-opacity-30 {
+  --tw-bg-opacity: 0.3
+}
+
+.restored-portfolio .bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops))
+}
+
+.restored-portfolio .bg-gradient-to-t {
+  background-image: linear-gradient(to top, var(--tw-gradient-stops))
+}
+
+.restored-portfolio .from-\[\#030712\] {
+  --tw-gradient-from: #030712 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(3 7 18 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+
+.restored-portfolio .from-cyan-500\/10 {
+  --tw-gradient-from: rgb(6 182 212 / 0.1) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(6 182 212 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+
+.restored-portfolio .from-cyan-600 {
+  --tw-gradient-from: #0891b2 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(8 145 178 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+
+.restored-portfolio .from-pink-500\/10 {
+  --tw-gradient-from: rgb(236 72 153 / 0.1) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(236 72 153 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+
+.restored-portfolio .via-transparent {
+  --tw-gradient-to: rgb(0 0 0 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)
+}
+
+.restored-portfolio .to-blue-600 {
+  --tw-gradient-to: #2563eb var(--tw-gradient-to-position)
+}
+
+.restored-portfolio .to-orange-500\/10 {
+  --tw-gradient-to: rgb(249 115 22 / 0.1) var(--tw-gradient-to-position)
+}
+
+.restored-portfolio .to-purple-500\/10 {
+  --tw-gradient-to: rgb(168 85 247 / 0.1) var(--tw-gradient-to-position)
+}
+
+.restored-portfolio .to-transparent {
+  --tw-gradient-to: transparent var(--tw-gradient-to-position)
+}
+
+.restored-portfolio .object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+
+.restored-portfolio .p-8 {
+  padding: 2rem
+}
+
+.restored-portfolio .px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem
+}
+
+.restored-portfolio .px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem
+}
+
+.restored-portfolio .px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem
+}
+
+.restored-portfolio .py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem
+}
+
+.restored-portfolio .py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem
+}
+
+.restored-portfolio .py-24 {
+  padding-top: 6rem;
+  padding-bottom: 6rem
+}
+
+.restored-portfolio .py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem
+}
+
+.restored-portfolio .pb-12 {
+  padding-bottom: 3rem
+}
+
+.restored-portfolio .text-center {
+  text-align: center
+}
+
+.restored-portfolio .font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace
+}
+
+.restored-portfolio .text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+
+.restored-portfolio .text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem
+}
+
+.restored-portfolio .text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem
+}
+
+.restored-portfolio .text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem
+}
+
+.restored-portfolio .text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+
+.restored-portfolio .text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem
+}
+
+.restored-portfolio .text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+
+.restored-portfolio .font-bold {
+  font-weight: 700
+}
+
+.restored-portfolio .uppercase {
+  text-transform: uppercase
+}
+
+.restored-portfolio .italic {
+  font-style: italic
+}
+
+.restored-portfolio .leading-relaxed {
+  line-height: 1.625
+}
+
+.restored-portfolio .leading-tight {
+  line-height: 1.25
+}
+
+.restored-portfolio .tracking-wider {
+  letter-spacing: 0.05em
+}
+
+.restored-portfolio .tracking-widest {
+  letter-spacing: 0.1em
+}
+
+.restored-portfolio .text-blue-400 {
+  --tw-text-opacity: 1;
+  color: rgb(96 165 250 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-cyan-200 {
+  --tw-text-opacity: 1;
+  color: rgb(165 243 252 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-cyan-300 {
+  --tw-text-opacity: 1;
+  color: rgb(103 232 249 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-cyan-300\/70 {
+  color: rgb(103 232 249 / 0.7)
+}
+
+.restored-portfolio .text-cyan-400 {
+  --tw-text-opacity: 1;
+  color: rgb(34 211 238 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-gray-300 {
+  --tw-text-opacity: 1;
+  color: rgb(209 213 219 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-gray-400 {
+  --tw-text-opacity: 1;
+  color: rgb(156 163 175 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-green-400 {
+  --tw-text-opacity: 1;
+  color: rgb(74 222 128 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-orange-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 146 60 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-pink-200 {
+  --tw-text-opacity: 1;
+  color: rgb(251 207 232 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-pink-400 {
+  --tw-text-opacity: 1;
+  color: rgb(244 114 182 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-purple-200 {
+  --tw-text-opacity: 1;
+  color: rgb(233 213 255 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-purple-400 {
+  --tw-text-opacity: 1;
+  color: rgb(192 132 252 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .text-yellow-400 {
+  --tw-text-opacity: 1;
+  color: rgb(250 204 21 / var(--tw-text-opacity, 1))
+}
+
+.restored-portfolio .opacity-0 {
+  opacity: 0
+}
+
+.restored-portfolio .opacity-90 {
+  opacity: 0.9
+}
+
+.restored-portfolio .shadow-\[0_0_15px_rgba\(34\2c 211\2c 238\2c 0\.3\)\] {
+  --tw-shadow: 0 0 15px rgba(34,211,238,0.3);
+  --tw-shadow-colored: 0 0 15px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+.restored-portfolio .backdrop-blur-md {
+  --tw-backdrop-blur: blur(12px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+}
+
+.restored-portfolio .transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+.restored-portfolio .transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+.restored-portfolio .transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+.restored-portfolio .duration-300 {
+  transition-duration: 300ms
+}
+
+.restored-portfolio .duration-500 {
+  transition-duration: 500ms
+}
+
+.restored-portfolio .duration-700 {
+  transition-duration: 700ms
+}
+
+.restored-portfolio .hover\:-translate-y-1:hover {
+  --tw-translate-y: -0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.restored-portfolio .hover\:from-cyan-500:hover {
+  --tw-gradient-from: #06b6d4 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(6 182 212 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+
+.restored-portfolio .hover\:to-blue-500:hover {
+  --tw-gradient-to: #3b82f6 var(--tw-gradient-to-position)
+}
+
+.restored-portfolio .hover\:shadow-\[0_0_30px_rgba\(6\2c 182\2c 212\2c 0\.4\)\]:hover {
+  --tw-shadow: 0 0 30px rgba(6,182,212,0.4);
+  --tw-shadow-colored: 0 0 30px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+.restored-portfolio :is(.group:hover .group-hover\:scale-110) {
+  --tw-scale-x: 1.1;
+  --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+.restored-portfolio :is(.group:hover .group-hover\:opacity-100) {
+  opacity: 1
+}
+
+@media (min-width: 768px) {
+  .restored-portfolio .md\:h-auto {
+    height: auto
+  }
+
+  .restored-portfolio .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .restored-portfolio .md\:bg-gradient-to-r {
+    background-image: linear-gradient(to right, var(--tw-gradient-stops))
+  }
+
+  .restored-portfolio .md\:p-12 {
+    padding: 3rem
+  }
+
+  .restored-portfolio .md\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem
+  }
+
+  .restored-portfolio .md\:text-5xl {
+    font-size: 3rem;
+    line-height: 1
+  }
+}
+
+@media (min-width: 1024px) {
+  .restored-portfolio .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+}

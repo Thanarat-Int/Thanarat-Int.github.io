@@ -1,5 +1,23 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/inter-latin-wght-italic.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: italic;
+    font-display: swap;
+}
+
 /* --- Project Verse: Core Variables & Utilities --- */
 :root {
+    --font-ui: 'Inter', 'Leelawadee UI', Tahoma, sans-serif;
+    font-family: var(--font-ui);
     --verse-bg: #030712;
     /* Deepest Void */
     --verse-accent-cyan: #22d3ee;
@@ -17,7 +35,6 @@ body {
         radial-gradient(circle at 85% 30%, rgba(6, 182, 212, 0.15), transparent 25%);
     background-attachment: fixed;
     color: #f8fafc;
-    font-family: 'Inter', sans-serif;
     overflow-x: hidden;
 }
 
@@ -38,13 +55,16 @@ body::before {
     pointer-events: none;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-family: 'Sora', sans-serif;
+button,
+input,
+optgroup,
+select,
+textarea,
+pre,
+code,
+kbd,
+samp {
+    font-family: inherit;
 }
 
 /* Animated Gradient Text */
@@ -244,7 +264,6 @@ h6 {
 }
 
 .swiper-slide-content h3 {
-    font-family: 'Sora', sans-serif;
     color: white;
     font-size: 1.25rem;
     font-weight: 700;
@@ -255,7 +274,6 @@ h6 {
 .swiper-slide-content p {
     color: #94a3b8;
     font-size: 0.8rem;
-    font-family: 'Mono', monospace;
     letter-spacing: 1px;
     text-transform: uppercase;
 }
@@ -896,6 +914,42 @@ h6 {
     border-radius: 9999px !important;
 }
 
+.portal-return {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    padding-inline: 0.55rem;
+    border-radius: 9999px;
+    color: #c8d9f9;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.portal-return[hidden] {
+    display: none;
+}
+
+.portal-return span {
+    display: block;
+    width: 0.9rem;
+    aspect-ratio: 1;
+    border: 1px solid #8aa9e5;
+    border-radius: 50%;
+    background: radial-gradient(circle, #c7ecff 18%, #547fbe 23%, transparent 44%);
+}
+
+.portal-return:is(:hover, :focus-visible) {
+    background: #6999ff26;
+    color: #f2f8ff;
+}
+
+.portal-return:focus-visible {
+    outline: 1px solid #dce7ff;
+    outline-offset: 2px;
+}
+
 /* Adjust timeline dot for the new theme */
 .timeline-dot {
     box-shadow: 0 0 15px var(--verse-accent-cyan);
@@ -1393,7 +1447,6 @@ h6 {
     margin-left: auto;
     font-size: 0.75rem;
     color: #22d3ee;
-    font-family: 'Courier New', monospace;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -1597,346 +1650,11 @@ h6 {
     }
 }
 
-/* ============================================ */
-/* ===== VERSE GATE — Minimalist Editorial Intro ===== */
-/* ============================================ */
-.verse-gate {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100vh;
-    height: 100dvh; /* dynamic viewport for mobile browsers */
-    z-index: 9998;
-    background-color: var(--verse-bg);
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    font-family: 'Sora', sans-serif;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* Living gradient — large soft color blobs that slowly drift, giving the void gentle movement */
-.vg-blobs {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    overflow: hidden;
-}
-.vg-blob {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(70px);
-    will-change: transform;
-}
-.vg-blob-a {
-    width: 46vmax;
-    height: 46vmax;
-    top: -14%;
-    left: -10%;
-    background: radial-gradient(circle at center, rgba(96, 41, 189, 0.30), transparent 62%);
-    animation: vg-blob-a 28s ease-in-out infinite;
-}
-.vg-blob-b {
-    width: 40vmax;
-    height: 40vmax;
-    top: -8%;
-    right: -12%;
-    background: radial-gradient(circle at center, rgba(6, 182, 212, 0.28), transparent 62%);
-    animation: vg-blob-b 32s ease-in-out infinite;
-}
-.vg-blob-c {
-    width: 38vmax;
-    height: 38vmax;
-    bottom: -18%;
-    left: 30%;
-    background: radial-gradient(circle at center, rgba(56, 189, 248, 0.20), transparent 64%);
-    animation: vg-blob-c 36s ease-in-out infinite;
-}
-@keyframes vg-blob-a {
-    0%, 100% { transform: translate(0, 0) scale(1); }
-    33%      { transform: translate(16vw, 10vh) scale(1.12); }
-    66%      { transform: translate(6vw, 20vh) scale(0.95); }
-}
-@keyframes vg-blob-b {
-    0%, 100% { transform: translate(0, 0) scale(1); }
-    33%      { transform: translate(-14vw, 14vh) scale(1.1); }
-    66%      { transform: translate(-4vw, 4vh) scale(0.92); }
-}
-@keyframes vg-blob-c {
-    0%, 100% { transform: translate(0, 0) scale(1); }
-    50%      { transform: translate(-12vw, -16vh) scale(1.14); }
-}
-
-/* Occasional diagonal light sweep — a subtle, premium moment of motion */
-.vg-beam {
-    position: absolute;
-    inset: -30%;
-    z-index: 0;
-    pointer-events: none;
-    background: linear-gradient(115deg,
-        transparent 44%,
-        rgba(186, 230, 253, 0.05) 49%,
-        rgba(255, 255, 255, 0.08) 50%,
-        rgba(186, 230, 253, 0.05) 51%,
-        transparent 56%);
-    background-size: 300% 300%;
-    background-position: 120% 0%;
-    animation: vg-beam-sweep 11s ease-in-out 2s infinite;
-}
-@keyframes vg-beam-sweep {
-    0%   { background-position: 120% 0%; }
-    45%  { background-position: -40% 0%; }
-    100% { background-position: -40% 0%; }
-}
-
-/* Drifting starfield (canvas) — slow parallax movement, like gliding through space */
-.vg-starfield {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    opacity: 0;
-    animation: vg-fade-in 2s ease-out 0.2s forwards;
-}
-
-/* Fine dot-grid — adds engineered texture toward the edges, fades out near the text so it never fights with it */
-.vg-grid {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    background-image: radial-gradient(circle, rgba(226, 232, 240, 0.16) 1px, transparent 1px);
-    background-size: 32px 32px;
-    -webkit-mask-image: radial-gradient(circle at 50% 44%, transparent 0%, transparent 20%, black 62%);
-    mask-image: radial-gradient(circle at 50% 44%, transparent 0%, transparent 20%, black 62%);
-    animation: vg-grid-breathe 10s ease-in-out infinite;
-}
-@keyframes vg-grid-breathe {
-    0%, 100% { opacity: 0.4; }
-    50%      { opacity: 0.65; }
-}
-
-/* Soft spotlight directly behind the content — gives the type something to sit on */
-.vg-spotlight {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: min(680px, 72vw);
-    height: min(440px, 48vh);
-    transform: translate(-50%, -55%);
-    background: radial-gradient(ellipse at center, rgba(56, 189, 248, 0.12), rgba(168, 85, 247, 0.07) 45%, transparent 75%);
-    filter: blur(50px);
-    pointer-events: none;
-    z-index: 0;
-    animation: vg-spotlight-breathe 9s ease-in-out infinite;
-}
-@keyframes vg-spotlight-breathe {
-    0%, 100% { opacity: 0.75; }
-    50%      { opacity: 1; }
-}
-
-/* Center clickable stage */
-.vg-stage {
-    position: relative;
-    z-index: 10;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    padding: clamp(30px, 6vh, 70px) clamp(16px, 4vw, 60px);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: inherit;
-    font-family: inherit;
-    max-width: 100vw;
-    box-sizing: border-box;
-}
-
-/* Name — quiet confidence: one clean entrance, then a slow, refined light sheen (no glow, no filter tricks) */
-.vg-name {
-    font-size: clamp(1.9rem, 5.4vmin, 3.6rem);
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    margin: 0;
-    line-height: 1.15;
-    color: #f1f5f9; /* fallback for browsers without background-clip:text */
-    background: linear-gradient(100deg, #f1f5f9 0%, #f1f5f9 42%, #bae6fd 50%, #f1f5f9 58%, #f1f5f9 100%);
-    background-size: 260% auto;
-    background-position: 200% center;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    opacity: 0;
-    transform: translateY(14px);
-    animation:
-        vg-rise-in 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s forwards,
-        vg-name-sheen 6s ease-in-out 1.4s infinite;
-}
-@keyframes vg-name-sheen {
-    0%, 15%  { background-position: 200% center; }
-    50%      { background-position: 0% center; }
-    85%, 100% { background-position: -200% center; }
-}
-
-/* Thin rule that draws itself in, then carries a slow traveling highlight */
-.vg-rule {
-    position: relative;
-    display: block;
-    width: 0;
-    height: 1px;
-    margin: clamp(16px, 2.6vh, 22px) 0;
-    overflow: hidden;
-    background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.55), transparent);
-    animation: vg-rule-draw 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.55s forwards;
-}
-.vg-rule::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -50%;
-    width: 50%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.95), transparent);
-    animation: vg-rule-shimmer 3.4s ease-in-out 1.8s infinite;
-}
-@keyframes vg-rule-draw { to { width: clamp(56px, 8vw, 96px); } }
-@keyframes vg-rule-shimmer {
-    0%   { left: -50%; }
-    100% { left: 150%; }
-}
-
-/* Role — small, quiet, letter-spaced label */
-.vg-role {
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 3.5px;
-    text-transform: uppercase;
-    color: rgba(148, 163, 184, 0.85);
-    margin: 0 0 clamp(30px, 5.5vh, 52px);
-    opacity: 0;
-    animation: vg-fade-in 0.8s ease-out 0.75s forwards;
-}
-
-/* Enter cue — understated text link, not a glowing CTA */
-.vg-enter {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font-family: 'Sora', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 500;
-    letter-spacing: 1px;
-    color: rgba(226, 232, 240, 0.75);
-    opacity: 0;
-    animation: vg-fade-in 0.8s ease-out 1.05s forwards;
-    transition: color 0.25s ease;
-}
-.vg-enter-label { min-width: 4.8em; text-align: left; }
-.vg-enter-arrow {
-    font-size: 0.75rem;
-    color: rgba(125, 211, 252, 0.9);
-    animation: vg-arrow-nudge 2.2s ease-in-out 1.9s infinite;
-}
-.vg-stage:hover .vg-enter { color: #f8fafc; }
-.vg-stage:hover .vg-enter-arrow { animation-duration: 0.7s; }
-@keyframes vg-arrow-nudge {
-    0%, 100% { transform: translateX(0); }
-    50%      { transform: translateX(3px); }
-}
-
-/* Loading progress — the paced beat between "Enter" and the reveal, not an abrupt cut */
-.vg-progress {
-    display: block;
-    width: clamp(84px, 13vw, 120px);
-    height: 2px;
-    margin-top: 16px;
-    border-radius: 2px;
-    background: rgba(148, 163, 184, 0.18);
-    overflow: hidden;
-    opacity: 0;
-    transform: scaleX(0.85);
-    transition: opacity 0.3s ease, transform 0.3s ease;
-}
-.vg-progress-fill {
-    display: block;
-    height: 100%;
-    width: 0%;
-    border-radius: 2px;
-    background: linear-gradient(90deg, #7dd3fc, #c084fc);
-}
-.vg-stage.is-loading { pointer-events: none; }
-.vg-stage.is-loading .vg-enter-arrow { opacity: 0.4; animation: none; }
-.vg-stage.is-loading .vg-progress {
-    opacity: 1;
-    transform: scaleX(1);
-}
-.vg-stage.is-loading .vg-progress-fill {
-    animation: vg-progress-fill 0.85s cubic-bezier(0.3, 0.1, 0.2, 1) forwards;
-}
-@keyframes vg-progress-fill { to { width: 100%; } }
-
-@keyframes vg-fade-in { to { opacity: 1; } }
-@keyframes vg-rise-in { to { opacity: 1; transform: none; } }
-
-/* Respect reduced-motion: keep it elegant but still */
-@media (prefers-reduced-motion: reduce) {
-    .vg-name { animation: vg-rise-in 0.01s linear forwards; background-position: 0% center; }
-    .vg-rule { animation: none; width: 72px; }
-    .vg-rule::after { animation: none; display: none; }
-    .vg-role,
-    .vg-enter { animation: none; opacity: 1; }
-    .vg-enter-arrow { animation: none; }
-    .vg-aurora { animation: none; }
-    .vg-spotlight { animation: none; opacity: 0.85; }
-    .vg-grid { animation: none; opacity: 0.5; }
-    .vg-blob { animation: none; }
-    .vg-beam { display: none; }
-    .vg-starfield { animation: none; opacity: 1; }
-    .vg-progress-fill { animation-duration: 0.01s; }
-    body.entering-site main,
-    body.entering-site #header { animation: none !important; }
-}
-
-/* Open animation — a clean, understated crossfade (no portal theatrics) */
-.verse-gate.gate-open {
-    opacity: 0;
-    transition: opacity 0.5s ease;
-}
-.verse-gate.gate-open .vg-stage {
-    opacity: 0;
-    transform: translateY(-8px);
-    transition: opacity 0.4s ease, transform 0.4s ease;
-}
-
-/* Main page reveals in with a soft fade instead of snapping in */
-body.entering-site main {
-    animation: site-reveal 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both;
-}
-body.entering-site #header {
-    animation: site-header-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.5s both;
-}
-@keyframes site-reveal {
-    from { opacity: 0; transform: translateY(10px); }
-    to   { opacity: 1; transform: none; }
-}
-@keyframes site-header-in {
-    from { opacity: 0; transform: translateY(-12px); }
-    to   { opacity: 1; transform: none; }
-}
-
 /* ===== Education — date badges, school logo chips + linked names ===== */
 .edu-date {
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    font-family: 'Sora', sans-serif;
     font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 1.5px;
@@ -2424,7 +2142,6 @@ body.entering-site #header {
     font-size: 2.5rem;
     font-weight: 800;
     color: rgba(255, 255, 255, 0.04);
-    font-family: 'Sora', sans-serif;
     line-height: 1;
     user-select: none;
 }
@@ -2486,7 +2203,6 @@ body.entering-site #header {
 
 /* Role title — replaces inline classes */
 .exp-role {
-    font-family: 'Sora', sans-serif;
     font-size: 1.55rem;
     font-weight: 700;
     color: #fff;
@@ -2530,7 +2246,6 @@ body.entering-site #header {
 .exp-company-sector {
     color: rgba(148, 163, 184, 0.7);
     font-size: 0.72rem;
-    font-family: 'Courier New', monospace;
     text-transform: uppercase;
     letter-spacing: 1.5px;
     margin: 4px 0 0 0;
@@ -2794,7 +2509,6 @@ body.entering-site #header {
     font-weight: 700;
     color: white;
     margin-bottom: 14px;
-    font-family: 'Sora', sans-serif;
 }
 
 .skill-card-pills {
@@ -2921,7 +2635,6 @@ body.entering-site #header {
     background: rgba(34, 197, 94, 0.08);
     border: 1px solid rgba(34, 197, 94, 0.35);
     color: rgba(134, 239, 172, 0.95);
-    font-family: 'Courier New', monospace;
     font-size: 0.7rem;
     letter-spacing: 2px;
     margin-bottom: 24px;
@@ -2986,7 +2699,6 @@ body.entering-site #header {
 }
 
 .hero-stat-num {
-    font-family: 'Sora', sans-serif;
     font-size: 1.85rem;
     font-weight: 800;
     line-height: 1;
@@ -2999,7 +2711,6 @@ body.entering-site #header {
 
 .hero-stat-label {
     font-size: 0.7rem;
-    font-family: 'Courier New', monospace;
     text-transform: uppercase;
     letter-spacing: 1.5px;
     color: rgba(148, 163, 184, 0.85);
@@ -3319,7 +3030,6 @@ body.entering-site #header {
 }
 
 .scroll-cue-text {
-    font-family: 'Courier New', monospace;
     font-size: 0.65rem;
     letter-spacing: 3px;
     text-transform: uppercase;
@@ -3397,11 +3107,10 @@ img { display: block; }
     .ai-hud { max-width: 60vw; }
 }
 
-/* Small phones (<=400px) — tighten hero + intro type */
+/* Small phones (<=400px) — tighten hero type */
 @media (max-width: 400px) {
     .nav-dock { width: 94%; }
     #home h1 { font-size: 2.5rem; line-height: 1.1; }
-    .vg-name { font-size: clamp(1.6rem, 8vw, 2.4rem); }
     .ai-hud { transform: scale(0.82); transform-origin: bottom right; }
 }
 

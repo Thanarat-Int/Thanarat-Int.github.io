@@ -1,6 +1,6 @@
 # Thanarat C. — Personal Portfolio
 
-> Personal portfolio website of **Thanarat Chuephasuk (กอล์ฟ)** — Applied AI Engineer.
+> Personal portfolio website of **Thanarat Chuephasuk (กอล์ฟ)** — AI & Digital Transformation Engineer.
 > Live site: **https://thanarat-int.github.io/**
 
 ---
@@ -11,34 +11,38 @@ This website was created as a **personal portfolio to support job applications**
 to present — clearly and professionally — who I am, the skills I have, and the projects I have
 built, so that recruiters and hiring teams can quickly understand my background and reach out.
 
-It focuses on my work as an **Applied AI Engineer / AI Automation Engineer**, covering real,
-hands-on projects in AI applications, RAG systems, dashboards, and workflow automation.
+It focuses on my work in **AI and digital transformation**, including AI agents, enterprise data analytics, full-stack development, and workflow automation.
 
 ## ✨ Features
 
-- **Cinematic intro gate** with an animated, responsive landing screen.
-- **Experience timeline, skills, projects, education, and certificates** sections.
-- **Babata AI** — an on-page assistant that answers questions about me
-  (skills, projects, experience, education, goals, contact). Runs fully client-side.
+- **Animated portal intro** with keyboard navigation and reduced-motion support.
+- **Holographic portfolio** featuring a profile portrait, experience timeline, skills, project showcases, education, and a 3D certificate gallery.
+- **Bābātǎ** answers questions in Thai and English using the résumé and portfolio knowledge base. Answers and source links are assembled in the browser.
 - **Fully responsive** — adapts automatically to phones, tablets, laptops, and large displays.
 - Downloadable up-to-date **résumé (PDF)**.
 
 ## 🛠 Tech Stack
 
-- **HTML5**, **CSS3** (custom + **Tailwind CSS**)
+- **HTML5** and **CSS3** with locally served assets.
+- Locally served variable fonts for the site UI ([Inter license](assets/fonts/Inter-OFL.txt)) and the portal title ([Space Grotesk license](assets/fonts/Space-Grotesk-OFL.txt)).
 - **Vanilla JavaScript** (no framework, no backend)
-- **Canvas** animations, **Swiper.js** for the certificates carousel
+- **Canvas** effects and a locally served **Swiper** certificate gallery.
 - Hosted on **GitHub Pages**
 
 ## 📁 Structure
 
 ```
 ├── index.html          # Main page
-├── css/style.css       # Styles + responsive rules
-├── js/main.js          # Interactions + Babata AI engine
+├── css/world.css       # Main portfolio styles and responsive layout
+├── css/style.css       # Original timeline, skills, projects and gallery styles
+├── css/restored-utilities.css # Tailwind utilities scoped to the restored sections
+├── css/portal.css      # Portal styles
+├── js/portal.js        # Canvas portal effects
+├── js/main.js          # Portfolio and chat interactions
+├── js/babata-knowledge.mjs # Bilingual portfolio answer retrieval
 ├── data/               # profile.json, knowledge.md (Babata AI knowledge base)
 ├── img/ , assets/      # Images, logos, résumé
-└── favicon.svg
+└── favicon.ico
 ```
 
 ## 👤 Credit
