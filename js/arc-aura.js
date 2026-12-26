@@ -71,7 +71,7 @@ void main() {
         float core = exp(-distanceToStrand * 105.0);
         float corona = exp(-distanceToStrand * 27.0);
         float heat = smoothstep(0.24, 0.73, breakUp) * envelope;
-        vec3 tint = mix(vec3(0.38, 0.32, 0.87), vec3(0.63, 0.59, 0.98), 1.0 - height * 0.83);
+        vec3 tint = mix(vec3(0.23, 0.24, 0.68), vec3(0.45, 0.48, 0.95), 1.0 - height * 0.83);
         accumulate(light, transmittance, tint, heat * (core * 0.57 + corona * 0.22) * (1.0 + charge * 0.23));
     }
 
@@ -89,8 +89,8 @@ void main() {
         float twist = smoothstep(0.24, 0.76, flow);
         float density = cloud * envelope * twist * (0.33 + 0.12 * charge);
         float coreHeat = smoothstep(0.49, 0.82, flow) * (1.0 - 0.43 * height);
-        vec3 tint = mix(vec3(0.17, 0.13, 0.60), vec3(0.35, 0.32, 0.85), 1.0 - height * 0.74);
-        tint = mix(tint, vec3(0.72, 0.68, 0.96), coreHeat);
+        vec3 tint = mix(vec3(0.11, 0.12, 0.52), vec3(0.22, 0.24, 0.75), 1.0 - height * 0.74);
+        tint = mix(tint, vec3(0.50, 0.53, 0.89), coreHeat);
         accumulate(light, transmittance, tint, density);
     }
 
@@ -106,7 +106,7 @@ void main() {
         vec2 gap = p - origin - drift;
         float glow = exp(-length(gap * vec2(1.0, 0.57)) * 121.0);
         float falloff = sin(age * 3.14159) * (1.0 - 0.81 * age);
-        accumulate(light, transmittance, vec3(0.69, 0.64, 0.96), min(0.85, glow * falloff * (1.65 + charge)));
+        accumulate(light, transmittance, vec3(0.58, 0.62, 0.94), min(0.85, glow * falloff * (1.65 + charge)));
     }
 
     float alpha = 1.0 - transmittance;

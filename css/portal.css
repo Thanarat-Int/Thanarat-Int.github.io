@@ -12,12 +12,12 @@
     padding: 0;
     overflow: auto;
     overscroll-behavior: contain;
-    color: #eeecff;
-    background: #060611;
+    color: #dedfff;
+    background: #070811;
 }
 
 .verse-gate::backdrop {
-    background: #060611;
+    background: #070811;
 }
 
 .vg-layout {
@@ -29,9 +29,9 @@
     padding: 2rem 1rem;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at 50% 78%, #13133b 0%, transparent 53%),
-        radial-gradient(ellipse at 20% 52%, #100d21, transparent 50%),
-        radial-gradient(ellipse at 77% 48%, #0d0c26, transparent 46%);
+        radial-gradient(ellipse at 50% 78%, #111233 0%, transparent 53%),
+        radial-gradient(ellipse at 20% 52%, #0c0c21, transparent 50%),
+        radial-gradient(ellipse at 77% 48%, #0c0d24, transparent 46%);
 }
 
 .vg-layout::before,
@@ -45,9 +45,9 @@
 .vg-layout::before {
     inset: 0;
     background:
-        radial-gradient(circle, #c9c7ee 0.65px, transparent 1.6px) 14px 19px / 161px 143px,
-        radial-gradient(circle, #9890ed 0.5px, transparent 1.25px) 67px 54px / 127px 91px,
-        radial-gradient(circle, #7676bf 0.4px, transparent 1px) 40px 101px / 79px 113px;
+        radial-gradient(circle, #abaee9 0.65px, transparent 1.6px) 14px 19px / 161px 143px,
+        radial-gradient(circle, #777cde 0.5px, transparent 1.25px) 67px 54px / 127px 91px,
+        radial-gradient(circle, #686eb5 0.4px, transparent 1px) 40px 101px / 79px 113px;
     opacity: 0.48;
     mask-image: radial-gradient(ellipse at center, transparent 11%, #000 64%, transparent 100%);
 }
@@ -58,8 +58,8 @@
     transform: perspective(440px) rotateX(63deg);
     transform-origin: center top;
     background-image:
-        linear-gradient(#6867c522 1px, transparent 1px),
-        linear-gradient(90deg, #6867c522 1px, transparent 1px);
+        linear-gradient(#646bc51b 1px, transparent 1px),
+        linear-gradient(90deg, #646bc51b 1px, transparent 1px);
     background-size: 4.5rem 3.5rem;
     mask-image: radial-gradient(ellipse at 50% 0%, #000 4%, transparent 61%);
 }
@@ -78,8 +78,8 @@
     inset: 2%;
     border-radius: 50%;
     background:
-        radial-gradient(circle, #070713 41%, #0c0c22 65%, #16163f 79%, transparent 100%);
-    box-shadow: 0 0 4.75rem #5550cf2e;
+        radial-gradient(circle, #040510 41%, #050614 65%, #090b25 79%, transparent 100%);
+    box-shadow: 0 0 4.75rem #3f46bb21;
 }
 
 .vg-field::before {
@@ -87,8 +87,8 @@
     position: absolute;
     inset: -1%;
     border-radius: 50%;
-    background: conic-gradient(from 14deg, #ebe9ff, #6966d5 18%, #5a4bdf 36%, #b9afff 52%,
-        #8484ef 72%, #30287c 86%, #ebe9ff);
+    background: conic-gradient(from 14deg, #8c94e8, #5058c7 18%, #343dc0 36%, #7876e3 52%,
+        #5c5fd5 72%, #262965 86%, #8c94e8);
     mask-image: radial-gradient(farthest-side, transparent 97.4%, #000 99%, transparent 100%);
     opacity: 0.68;
 }
@@ -145,8 +145,8 @@
     z-index: -2;
     inset: -20% -28% -29%;
     background:
-        radial-gradient(ellipse 26% 36% at 50% 46%, #6663d94a, transparent 92%),
-        radial-gradient(ellipse 36% 38% at 50% 61%, #493fab68, #1e1b4a38 60%, transparent 92%);
+        radial-gradient(ellipse 26% 36% at 50% 46%, #464bcc2e, transparent 92%),
+        radial-gradient(ellipse 36% 38% at 50% 61%, #2a2c9d4b, #15183a2d 60%, transparent 92%);
     filter: blur(6px);
     pointer-events: none;
 }
@@ -160,8 +160,8 @@
     position: absolute;
     z-index: 2;
     inset: 6% 9%;
-    background: linear-gradient(158deg, transparent 44%, #9c91f855 47%, #ded8ffe6 49%,
-        #f2efff 50%, #a99af59a 52%, transparent 57%) 50% 122% / 120% 235% no-repeat;
+    background: linear-gradient(158deg, transparent 44%, #7379ef18 47%, #9b9df5b3 48%,
+        #e0e3ff 50%, #858af987 52%, transparent 57%) 50% 122% / 120% 235% no-repeat;
     mask: url('../img/thanarat-logo.png?v=2') center / contain no-repeat;
     mix-blend-mode: screen;
     opacity: 0;
@@ -169,23 +169,23 @@
 }
 
 .vg-enter-logo {
-    --logo-brightness: 1.18;
+    --logo-brightness: 0.61;
     display: block;
     width: 82%;
     height: 88%;
     object-fit: contain;
     filter:
-        saturate(0.76) hue-rotate(43deg) brightness(var(--logo-brightness))
-        drop-shadow(0 0 1px #e6e3ff)
-        drop-shadow(0 0 2.6px #ada4ffd7)
-        drop-shadow(0 0 7px #6155ed7d);
+        grayscale(1) brightness(var(--logo-brightness)) sepia(1) hue-rotate(202deg) saturate(2.05)
+        drop-shadow(0 0 1px #c4c7ff8a)
+        drop-shadow(0 0 2.6px #797ee391)
+        drop-shadow(0 0 7px #5659dc57);
     pointer-events: none;
     user-select: none;
 }
 
 .vg-enter:is(:hover, :active, :focus-visible) .vg-enter-logo,
 .is-opening .vg-enter-logo {
-    --logo-brightness: 1.34;
+    --logo-brightness: 0.68;
 }
 
 .vg-enter:is(:hover, :active) .vg-core::before,
@@ -207,7 +207,7 @@
 .vg-crossing {
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse at center, #f0ecff, #b8acf9 24%, #6354dc 52%, #1c1847 77%, #060611);
+    background: radial-gradient(ellipse at center, #e0e2ff, #a1a2f1 24%, #5056d4 52%, #141838 77%, #070811);
     opacity: 0;
     pointer-events: none;
 }
@@ -215,6 +215,10 @@
 @media (prefers-reduced-motion: no-preference) {
     .verse-gate {
         --vg-open-duration: 1.2s;
+    }
+
+    .vg-core::after {
+        animation: vg-core-light-travel 5.4s ease-in-out infinite;
     }
 
     .vg-enter:active .vg-core::after,
@@ -235,7 +239,7 @@
         position: absolute;
         inset: 9%;
         border-radius: 50%;
-        background: radial-gradient(ellipse, #ede8ff 4%, #b0a2fb 22%, #7666ed87 48%, transparent 70%);
+        background: radial-gradient(ellipse, #d7dcff 4%, #969af1 22%, #5e68e473 48%, transparent 70%);
         animation: vg-ignite calc(var(--vg-open-duration) * 0.86) cubic-bezier(0.4, 0, 0.46, 1) both;
     }
 
@@ -251,6 +255,25 @@
     body.entering-site main,
     body.entering-site #header {
         animation: site-reveal 0.4s ease-out both;
+    }
+
+    @keyframes vg-core-light-travel {
+        0%, 100% {
+            background-position: 50% 118%;
+            opacity: 0;
+        }
+
+        18% { opacity: 0.34; }
+        34% {
+            background-position: 50% 50%;
+            opacity: 0.84;
+        }
+        49% { opacity: 0.43; }
+
+        66%, 84% {
+            background-position: 50% -14%;
+            opacity: 0;
+        }
     }
 
     @keyframes vg-core-scan-on-open {
