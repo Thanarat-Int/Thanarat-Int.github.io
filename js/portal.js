@@ -1,4 +1,4 @@
-import { createArcAura } from './arc-aura.js';
+import { createArcAura } from './arc-aura.js?v=2';
 
 (() => {
     const dialog = document.getElementById('verse-gate');
@@ -11,7 +11,7 @@ import { createArcAura } from './arc-aura.js';
     const aura = createArcAura(auraCanvas);
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
     const turn = Math.PI * 2;
-    const colors = ['#56bfff', '#727bff', '#8dddff', '#ab96ff'];
+    const colors = ['#7270df', '#8676f4', '#a9a7f7', '#c0b3ff'];
     let sparkCount = 0;
     let filamentCount = 0;
     let radius = 0;
@@ -49,20 +49,20 @@ import { createArcAura } from './arc-aura.js';
         context.setTransform(radius, 0, 0, radius, canvas.width / 2, canvas.height / 2);
         rimGradient = context.createConicGradient?.(-2.15, 0, 0)
             ?? context.createLinearGradient(-0.85, -0.85, 0.85, 0.85);
-        rimGradient.addColorStop(0, '#e0faff');
-        rimGradient.addColorStop(0.15, '#48bfff');
-        rimGradient.addColorStop(0.36, '#8471ff');
-        rimGradient.addColorStop(0.54, '#c6bdff');
-        rimGradient.addColorStop(0.72, '#4497ff');
-        rimGradient.addColorStop(0.92, '#6dccff');
-        rimGradient.addColorStop(1, '#e0faff');
+        rimGradient.addColorStop(0, '#e2dfff');
+        rimGradient.addColorStop(0.15, '#7473df');
+        rimGradient.addColorStop(0.36, '#6558e5');
+        rimGradient.addColorStop(0.54, '#c4bcfe');
+        rimGradient.addColorStop(0.72, '#6053db');
+        rimGradient.addColorStop(0.92, '#9293ef');
+        rimGradient.addColorStop(1, '#e2dfff');
 
         haloGradient = context.createRadialGradient(0, 0, 0.65, 0, 0, 1.26);
-        haloGradient.addColorStop(0, '#2642a900');
-        haloGradient.addColorStop(0.32, '#3459d749');
-        haloGradient.addColorStop(0.54, '#447efa7d');
-        haloGradient.addColorStop(0.74, '#3738bd38');
-        haloGradient.addColorStop(1, '#282cb100');
+        haloGradient.addColorStop(0, '#28217d00');
+        haloGradient.addColorStop(0.32, '#2f298f36');
+        haloGradient.addColorStop(0.54, '#5249ce5e');
+        haloGradient.addColorStop(0.74, '#3428932d');
+        haloGradient.addColorStop(1, '#24207300');
 
         draw(time, charge);
     }
@@ -149,7 +149,7 @@ import { createArcAura } from './arc-aura.js';
             light.addColorStop(0, color + '00');
             light.addColorStop(0.32, color + '80');
             light.addColorStop(0.67, color);
-            light.addColorStop(0.86, '#e1f9ff');
+            light.addColorStop(0.86, '#ebe6ff');
             light.addColorStop(1, color + '00');
 
             context.beginPath();
@@ -197,11 +197,11 @@ import { createArcAura } from './arc-aura.js';
                 if (joint === 0) context.moveTo(vertex.x, vertex.y);
                 else context.lineTo(vertex.x, vertex.y);
             }
-            context.strokeStyle = '#4c96ff';
+            context.strokeStyle = '#6559e5';
             context.globalAlpha = envelope * 0.32;
             context.lineWidth = 0.026;
             context.stroke();
-            context.strokeStyle = '#caeaff';
+            context.strokeStyle = '#d6ceff';
             context.globalAlpha = envelope * 0.92;
             context.lineWidth = 0.004 + power * 0.0015;
             context.stroke();
@@ -233,7 +233,7 @@ import { createArcAura } from './arc-aura.js';
             const angle = seconds * -0.78 + wave * 2.2;
             context.beginPath();
             context.arc(0, 0, 0.24 + phase * 0.91, angle, angle + 1.42);
-            context.strokeStyle = '#8dd4ff';
+            context.strokeStyle = '#aea2fa';
             context.lineWidth = 0.003 + phase * 0.006;
             context.globalAlpha = Math.sin(Math.PI * phase) * opening * 0.58;
             context.stroke();
